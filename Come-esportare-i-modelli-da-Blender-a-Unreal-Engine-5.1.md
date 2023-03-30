@@ -1,7 +1,7 @@
 -  [Controlli sulla mesh](#controlli-sulla-mesh)
    - [Orientamento delle facce](#orientamento-delle-facce)
    - [Origine in 0,0,0](#origine-in-0,0,0)
-- Impostazioni Esportazione FBX
+- [Impostazioni Esportazione FBX](#impostazioni-esportazione-fbx)
 
 ***
 
@@ -27,3 +27,5 @@ Ora controllare che nella parte visibile esternamente della mesh **non** ci sian
 - ### Origine in 0,0,0
 Per facilitare il posizionamento dell'oggetto nell'ambiente 3D è necessario che le coordinate del suo punto di origine siano nel punto 0,0,0.
 > _//TODO: inserire spiegazione di come verificare l'origine_
+
+# Impostazioni Esportazione FBX
