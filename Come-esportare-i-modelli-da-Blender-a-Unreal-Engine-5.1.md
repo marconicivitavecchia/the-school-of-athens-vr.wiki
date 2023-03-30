@@ -1,10 +1,14 @@
-- Controlli sulla mesh
-  - [Orientamento delle facce](#orientamento-delle-facce)
-  - [Origine in 0,0,0](#origine-in-0,0,0)
+-  [Controlli sulla mesh](#controlli-sulla-mesh)
+   - [Orientamento delle facce](#orientamento-delle-facce)
+   - [Origine in 0,0,0](#origine-in-0,0,0)
+- Impostazioni Esportazione FBX
+
 ***
+
 Una volta creata la mesh principale ci sono vari passaggi per esportare correttamente il modello da Blender:
 
-# Orientamento delle facce
+# Controlli sulla mesh
+- ### Orientamento delle facce
 Per una corretta visualizzazione del modello sul motore di gioco tutte le facce esterne devono essere orientate correttamente. Verificare l'orientamento delle facce su Blender tramite il menu overlay e spuntando l'opzione "_Face Orientation_". 
 
 
