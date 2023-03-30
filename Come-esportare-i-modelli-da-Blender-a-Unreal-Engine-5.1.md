@@ -24,6 +24,6 @@ Ora controllare che nella parte visibile esternamente della mesh **non** ci sian
 </p>
 </details>
 
-# Origine in 0,0,0
+- ### Origine in 0,0,0
 Per facilitare il posizionamento dell'oggetto nell'ambiente 3D è necessario che le coordinate del suo punto di origine siano nel punto 0,0,0.
 > _//TODO: inserire spiegazione di come verificare l'origine_
